@@ -1,2 +1,13 @@
-# tp1-open-science
-Analyse de courbes de croissance bactérienne
+# Courbes de croissance bactérienne
+
+## Objectif
+Analyser des courbes de croissance bactérienne.
+
+## Données
+Mesures de DO600, une mesure par heure pendant 12 h (data/raw/croissance.csv).
+
+## Auteure
+alaa sabeur
+
+## Licence
+MIT
