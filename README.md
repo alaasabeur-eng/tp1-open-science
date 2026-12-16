@@ -11,5 +11,7 @@ alaa sabeur
 
 ## Licence
 MIT
+
 ## Méthode
 Le taux de croissance est calculé sur la phase exponentielle.
+Les mesures sont réalisées à 37 °C.
